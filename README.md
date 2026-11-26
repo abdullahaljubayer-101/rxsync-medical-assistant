@@ -1,4 +1,4 @@
-# 💊 RxSync
+# 💊 RxSync: Medical Assistant
 
 ![React Native](https://img.shields.io/badge/React_Native-0.81-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Expo](https://img.shields.io/badge/Expo-54-000020?style=flat-square&logo=expo&logoColor=white)
@@ -75,8 +75,8 @@ The function asks for JSON only, in a fixed shape:
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/abdullahaljubayer-101/rxsync.git
-cd rxsync
+git clone https://github.com/abdullahaljubayer-101/rxsync-medical-assistant.git
+cd rxsync-medical-assistant
 npm install
 ```
 
